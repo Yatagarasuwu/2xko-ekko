@@ -1,0 +1,18 @@
+{
+  "overview": "Ekko is a versatile character…",
+  "normals": [
+    {
+      "name": "5L",
+      "damage": "40",
+      "guard": "Mid",
+      "startup": 6,
+      "active": 2,
+      "recovery": 12,
+      "onBlock": -1,
+      "desc": "Fast jab used for pressure."
+    }
+  ],
+  "specials": [],
+  "assists": [],
+  "supers": []
+}
