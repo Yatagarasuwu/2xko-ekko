@@ -1,0 +1,19 @@
+{
+  "setups": [
+    {
+      "name": "Burrito",
+      "overview": "Strong oki option after limit strike",
+      "instructions": "Install Super, then backdash, jump backwards, JS1, S2 teleport, grab, S2 teleport."
+    }
+  ],
+  "comparison": [
+    {
+      "setup": "Burrito",
+      "getupAttack": true,
+      "roll": true,
+      "plus": false,
+      "safe": true,
+      "difficult": true
+    }
+  ]
+}
