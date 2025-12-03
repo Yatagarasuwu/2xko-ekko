@@ -1,0 +1,18 @@
+{
+  "major": [
+    {
+      "starter": "Light",
+      "notation": "2L > 5M > 2H > JH > 66 > JH > JS2 > 5H > 2H > JH > JS2",
+      "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "description": "BnB from light starter."
+    }
+  ],
+  "niche": [
+    {
+      "combo": "2L > 5M > 5S2 > 5S2 > 5L > 5M > 5H > 5S2 > 2S2 > J[S2] > S1Super > S2 > JM > Tag Launch",
+      "position": "Corner",
+      "damage": "X Before Tag Launch",
+      "notes": "Meter Dump, difficult"
+    }
+  ]
+}
