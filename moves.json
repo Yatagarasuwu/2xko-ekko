@@ -9,10 +9,297 @@
       "active": 2,
       "recovery": 12,
       "onBlock": -1,
-      "desc": "Fast jab used for pressure."
-    }
+      "desc": "Fast jab used for pressure.",
+      "image": "assets/moves/5L"
+    },
+    
+     {
+      "name": "2L",
+      "damage": "40",
+      "guard": "Low",
+      "startup": 7,
+      "active": 3,
+      "recovery": 12,
+      "onBlock": -2,
+      "desc": "Fastest low option for mixups and pressure",
+      "image": "assets/moves/2L"
+    },
+      
+    {
+      "name": "5M",
+      "damage": "55",
+      "guard": "Mid",
+      "startup": 10,
+      "active": 5,
+      "recovery": 17,
+      "onBlock": -5,
+      "desc": "Ekko's 5M is fast, quite big, and slightly disjointed. Combined with his speed, it makes for an insane poke.",
+      "image": "assets/moves/5M"
+    },
+    
+    {
+      "name": "2M",
+      "damage": "55",
+      "guard": "Low",
+      "startup": 10,
+      "active": 4,
+      "recovery": 16,
+      "onBlock": -3,
+      "desc": "Standard issue 2M. Ekko does not have a low sweep, so after blocking this the opponent is free to retreating guard the rest of your blockstring.",
+      "image": "assets/moves/2M"
+    },
+
+    {
+      "name": "5H",
+      "damage": "70",
+      "guard": "Mid",
+      "startup": 13,
+      "active": 3,
+      "recovery": 21,
+      "onBlock": -3,
+      "desc": "Ekko's 5H is good yet mostly outclassed by 5M in neutral.",
+      "image": "assets/moves/5H"
+    },
+    
+    {
+      "name": "2H",
+      "damage": "70",
+      "guard": "Mid",
+      "startup": 13,
+      "active": 3,
+      "recovery": 25,
+      "onBlock": -9,
+      "desc": "A slightly forward advancing antiair like many in 2XKO. Ekko does get to go into a BnB with limit strike and good oki for antiairing, giving him better reward than average.",
+      "image": "assets/moves/2H"
+    },
+
+    {
+      "name": "J.L",
+      "damage": "40",
+      "guard": "High",
+      "startup": 7,
+      "active": 4,
+      "recovery": 18,
+      "onBlock": +6~11,
+      "desc": "Can cancel into itself on hit, typically used to force a jumping opponent back down on block when air throw or other aerials would be too slow or risky.",
+      "image": "assets/moves/JL"
+    },
+
+    
+    {
+      "name": "J.M",
+      "damage": "55",
+      "guard": "High",
+      "startup": 9,
+      "active": 5,
+      "recovery": 20,
+      "onBlock": +9~15,
+      "desc": "Good Air-To-Air",
+      "image": "assets/moves/JM"
+    },
+
+    {
+      "name": "J.H",
+      "damage": "70",
+      "guard": "High",
+      "startup": 13,
+      "active": 3,
+      "recovery": 32,
+      "onBlock": +8~19,
+      "desc": "Charageable jumping normal. The charged version is essential to Ekko's hardest and stylish combos. Otherwise use J.H hop J.H in combos.",
+      "image": "assets/moves/JH"
+    },
+
+    {
+      "name": "J.2H",
+      "damage": "65",
+      "guard": "High",
+      "startup": 12,
+      "active": 5,
+      "recovery": 31,
+      "onBlock": +8~19,
+      "desc": "Hits behind ekko, incredibly useful after hopping.",
+      "image": "assets/moves/J2H"
+    },
+
+  
+    {
+      "name": "Hop",
+      "damage": "none",
+      "guard": "N/A",
+      "startup": 20,
+      "active": ?,
+      "recovery": ?,
+      "onBlock": N/A,
+      "desc": "Hop forward mid-air. Able to be cancelled into any air move after frame 7.",
+      "image": "assets/moves/Hop"
+    },
+    
+   {
+      "name": "3M",
+      "damage": "65",
+      "guard": "High",
+      "startup": 22,
+      "active": 2,
+      "recovery": 16,
+      "onBlock": -3,
+      "desc": "Hits overhead. Not cancelable, even into supers.",
+      "image": "assets/moves/3M"
+    },
+    
+    
   ],
-  "specials": [],
-  "assists": [],
-  "supers": []
+  "specials": [
+    
+     {
+      "name": "Timewinder",
+      "damage": "80",
+      "guard": "Mid",
+      "startup": 15,
+      "active": ~80,
+      "recovery": 47,
+      "onBlock": -9,
+      "desc": "Quickly-traveling projectile that slows near max-distance. If hits while slowed, opponent is placed in a time-slow reaction. Ekko can bat Timewinder with his heavies.",
+      "image": "assets/moves/Timewinder"
+    },
+
+     {
+      "name": "Temporal Slip",
+      "damage": "163",
+      "guard": "All",
+      "startup": 19,
+      "active": 4(6)5(16)3,
+      "recovery": 24,
+      "onBlock": -12,
+      "desc": "Fast-forward 3-hit strike. Passes through opponent before final hit unless they're in the corner.",
+      "image": "assets/moves/TemporalSlip"
+    },
+
+      {
+      "name": "Timewinder Toss",
+      "damage": "80",
+      "guard": "Mid",
+      "startup": 24,
+      "active": ~80,
+      "recovery": 24,
+      "onBlock": 0,
+      "desc": "Upward-arcing projectile that slows as it falls. If hits while slowed, opponent is placed in a time-slow reaction. Ekko can bat Timewinder with his heavies.",
+      "image": "assets/moves/TimewinderToss"
+    },
+
+    {
+      "name": "Chronostrike",
+      "damage": "80",
+      "guard": "Mid",
+      "startup": 16,
+      "active": 4,
+      "recovery": 20,
+      "onBlock": -5,
+      "desc": "Traveling strike. Creates an Afterimage. Hold 32 frames for Volatile Afterimage. Hold forward to ensure Ekko does not rewind.",
+      "image": "assets/moves/Chronostrike"
+    },
+
+    {
+      "name": "Replay",
+      "damage": "80",
+      "guard": "Mid",
+      "startup": 22,
+      "active": 6,
+      "recovery": 24,
+      "onBlock": -13,
+      "desc": "Rewind to Afterimage for a traveling strike. Possesses the rewind move property of being Invulnerable for its first 5 frames, making extremely well timed rewinds able to dodge low active frame attacks.",
+      "image": "assets/moves/Replay"
+    },
+
+     {
+      "name": "Chronoswitch",
+      "damage": "None",
+      "guard": "N/A",
+      "startup": 27,
+      "active": ?,
+      "recovery": 12,
+      "onBlock": N/A,
+      "desc": "Rewind to Volatile Afterimage then take any action. Can be cancelled into any action at frame 15, except backdash or block. Invulnerable for its first 5 frames, notably allowing Ekko to invuln through get-up attack in popular oki setups.",
+      "image": "assets/moves/Chronoswitch"
+    },
+
+
+      {
+      "name": "Phase Dive",
+      "damage": "None",
+      "guard": "N/A",
+      "startup": 29,
+      "active": ?,
+      "recovery": ?,
+      "onBlock": N/A,
+      "desc": "Roll that passes through, with partial invulnerability. Creates an afterimage. Hold for Volatile Afterimage.",
+      "image": "assets/moves/PhaseDive"
+    },
+
+  ],
+  "assists": [
+      {
+      "name": "My Time",
+      "damage": "None",
+      "guard": "N/A",
+      "startup": 29,
+      "active": ?,
+      "recovery": ?,
+      "onBlock": N/A,
+      "desc": "Dashing strike. My time is a massive neutral threat and the reason Ekko likes 2x Assist so much.",
+      "image": "assets/moves/MyTime"
+    },
+
+     {
+      "name": "Timewinder Assist",
+      "damage": "None",
+      "guard": "N/A",
+      "startup": 29,
+      "active": ?,
+      "recovery": ?,
+      "onBlock": N/A,
+      "desc": "Timewinder projectile. Has the same properties as regular timewinder, including the possibility of freezing the opponent.",
+      "image": "assets/moves/TimewinderAssist"
+    },
+    
+  ],
+  "supers": [
+
+    {
+      "name": "Mega Timewinder",
+      "damage": "220",
+      "guard": "Mid",
+      "startup": 12,
+      "active": ?,
+      "recovery": 50,
+      "onBlock": -3,
+      "desc": "Expanded Timewinder that hits multiple times and returns. Ekko can bat Mega Timewinder with his heavies.",
+      "image": "assets/moves/MegaTimewinder"
+    },
+
+     {
+      "name": "Tangled Timeline",
+      "damage": "None",
+      "guard": "N/A",
+      "startup": 7,
+      "active": ?,
+      "recovery": 17,
+      "onBlock": N/A,
+      "desc": "Install that creates a Volatile Afterimage. It persists for several seconds, and can be rewound to multiple times. Rewinding uses install timer.",
+      "image": "assets/moves/TangledTimeline"
+    },
+
+    {
+      "name": "Attempt #37",
+      "damage": "480",
+      "guard": "Mid",
+      "startup": 10,
+      "active": 3,
+      "recovery": 40,
+      "onBlock": -22,
+      "desc": "Ekko's ultimate, therefore it uses 3 meter and is invincible. High damage. Won't use too much as install super is too important.",
+      "image": "assets/moves/5L"
+    },
+    
+  ]
 }
