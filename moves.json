@@ -1,5 +1,5 @@
 {
-  "overview": "THIS ONE IS ON GITHUB",
+  "overview": "Github JSON.",
   "normals": [
     {
       "name": "5L",
@@ -80,7 +80,7 @@
       "startup": 7,
       "active": 4,
       "recovery": 18,
-      "onBlock": +6~11,
+      "onBlock": "+6~11",
       "desc": "Can cancel into itself on hit, typically used to force a jumping opponent back down on block when air throw or other aerials would be too slow or risky.",
       "image": "assets/moves/JL"
     },
@@ -93,7 +93,7 @@
       "startup": 9,
       "active": 5,
       "recovery": 20,
-      "onBlock": +9~15,
+      "onBlock": "+9~15",
       "desc": "Good Air-To-Air",
       "image": "assets/moves/JM"
     },
@@ -105,7 +105,7 @@
       "startup": 13,
       "active": 3,
       "recovery": 32,
-      "onBlock": +8~19,
+      "onBlock": "+8~19",
       "desc": "Charageable jumping normal. The charged version is essential to Ekko's hardest and stylish combos. Otherwise use J.H hop J.H in combos.",
       "image": "assets/moves/JH"
     },
@@ -117,7 +117,7 @@
       "startup": 12,
       "active": 5,
       "recovery": 31,
-      "onBlock": +8~19,
+      "onBlock": "+8~19",
       "desc": "Hits behind ekko, incredibly useful after hopping.",
       "image": "assets/moves/J2H"
     },
@@ -128,9 +128,9 @@
       "damage": "none",
       "guard": "N/A",
       "startup": 20,
-      "active": ?,
-      "recovery": ?,
-      "onBlock": N/A,
+      "active": "?",
+      "recovery": "?",
+      "onBlock": "N/A",
       "desc": "Hop forward mid-air. Able to be cancelled into any air move after frame 7.",
       "image": "assets/moves/Hop"
     },
@@ -145,9 +145,7 @@
       "onBlock": -3,
       "desc": "Hits overhead. Not cancelable, even into supers.",
       "image": "assets/moves/3M"
-    },
-    
-    
+    }
   ],
   "specials": [
     
@@ -156,7 +154,7 @@
       "damage": "80",
       "guard": "Mid",
       "startup": 15,
-      "active": ~80,
+      "active": "~80",
       "recovery": 47,
       "onBlock": -9,
       "desc": "Quickly-traveling projectile that slows near max-distance. If hits while slowed, opponent is placed in a time-slow reaction. Ekko can bat Timewinder with his heavies.",
@@ -168,7 +166,7 @@
       "damage": "163",
       "guard": "All",
       "startup": 19,
-      "active": 4(6)5(16)3,
+      "active": "4(6)5(16)3",
       "recovery": 24,
       "onBlock": -12,
       "desc": "Fast-forward 3-hit strike. Passes through opponent before final hit unless they're in the corner.",
@@ -180,7 +178,7 @@
       "damage": "80",
       "guard": "Mid",
       "startup": 24,
-      "active": ~80,
+      "active": "~80",
       "recovery": 24,
       "onBlock": 0,
       "desc": "Upward-arcing projectile that slows as it falls. If hits while slowed, opponent is placed in a time-slow reaction. Ekko can bat Timewinder with his heavies.",
@@ -216,9 +214,9 @@
       "damage": "None",
       "guard": "N/A",
       "startup": 27,
-      "active": ?,
+      "active": "?",
       "recovery": 12,
-      "onBlock": N/A,
+      "onBlock": "N/A",
       "desc": "Rewind to Volatile Afterimage then take any action. Can be cancelled into any action at frame 15, except backdash or block. Invulnerable for its first 5 frames, notably allowing Ekko to invuln through get-up attack in popular oki setups.",
       "image": "assets/moves/Chronoswitch"
     },
@@ -229,13 +227,12 @@
       "damage": "None",
       "guard": "N/A",
       "startup": 29,
-      "active": ?,
-      "recovery": ?,
-      "onBlock": N/A,
+      "active": "?",
+      "recovery": "?",
+      "onBlock": "N/A",
       "desc": "Roll that passes through, with partial invulnerability. Creates an afterimage. Hold for Volatile Afterimage.",
       "image": "assets/moves/PhaseDive"
-    },
-
+    }
   ],
   "assists": [
       {
@@ -243,9 +240,9 @@
       "damage": "None",
       "guard": "N/A",
       "startup": 29,
-      "active": ?,
-      "recovery": ?,
-      "onBlock": N/A,
+      "active": "?",
+      "recovery": "?",
+      "onBlock": "N/A",
       "desc": "Dashing strike. My time is a massive neutral threat and the reason Ekko likes 2x Assist so much.",
       "image": "assets/moves/MyTime"
     },
@@ -255,13 +252,12 @@
       "damage": "None",
       "guard": "N/A",
       "startup": 29,
-      "active": ?,
-      "recovery": ?,
-      "onBlock": N/A,
+      "active": "?",
+      "recovery": "?",
+      "onBlock": "N/A",
       "desc": "Timewinder projectile. Has the same properties as regular timewinder, including the possibility of freezing the opponent.",
       "image": "assets/moves/TimewinderAssist"
-    },
-    
+    }
   ],
   "supers": [
 
@@ -270,7 +266,7 @@
       "damage": "220",
       "guard": "Mid",
       "startup": 12,
-      "active": ?,
+      "active": "?",
       "recovery": 50,
       "onBlock": -3,
       "desc": "Expanded Timewinder that hits multiple times and returns. Ekko can bat Mega Timewinder with his heavies.",
@@ -282,9 +278,9 @@
       "damage": "None",
       "guard": "N/A",
       "startup": 7,
-      "active": ?,
+      "active": "?",
       "recovery": 17,
-      "onBlock": N/A,
+      "onBlock": "N/A",
       "desc": "Install that creates a Volatile Afterimage. It persists for several seconds, and can be rewound to multiple times. Rewinding uses install timer.",
       "image": "assets/moves/TangledTimeline"
     },
@@ -299,7 +295,6 @@
       "onBlock": -22,
       "desc": "Ekko's ultimate, therefore it uses 3 meter and is invincible. High damage. Won't use too much as install super is too important.",
       "image": "assets/moves/5L"
-    },
-    
+    }
   ]
 }
